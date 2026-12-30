@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rae — Video Editor</title>
+<meta name="claude:search" content="Portfolio of Rae, a video editor. A clean one-page site with a showreel, selected work, short bio, software list and contact details.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fafaf8;--ink:#141414;--mute:#6b6b66;--line:#e6e6e0;--acc:#3d55e8}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+.w{max-width:1080px;margin:auto;padding:0 22px}
+a{color:inherit;text-decoration:none}
+nav.w{display:flex;justify-content:space-between;padding-top:22px;padding-bottom:22px;font-weight:500;font-size:14px}
+nav span a{margin-left:20px;color:var(--mute)}nav a:hover{color:var(--acc)}
+header{padding:64px 0 40px}
+h1{font-size:clamp(40px,8vw,84px);line-height:1.02;letter-spacing:-.035em;font-weight:800;max-width:14ch}
+h1 em{font-style:normal;color:var(--acc)}
+.lead{color:var(--mute);max-width:46ch;margin:20px 0 28px;font-size:18px}
+.btn{display:inline-block;background:var(--ink);color:#fff;border:0;border-radius:99px;padding:13px 24px;font:500 15px Inter,sans-serif;margin:0 8px 8px 0;cursor:pointer}
+.btn.o{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+video{width:100%;aspect-ratio:16/9;border-radius:14px;background:#000;display:block}
+section{padding:80px 0 0}
+h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);font-weight:500;border-top:1px solid var(--line);padding-top:18px;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:28px 18px}
+figure{grid-column:span 2}figure.big{grid-column:span 3}
+figure img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;display:block;transition:transform .35s}
+figure:hover img{transform:translateY(-4px)}
+figcaption{margin-top:10px;font-weight:700}figcaption small{display:block;font-weight:400;color:var(--mute)}
+.two{display:grid;grid-template-columns:3fr 2fr;gap:48px}
+.big-t{font-size:clamp(22px,3vw,30px);line-height:1.35;letter-spacing:-.015em}
+li{list-style:none;border-bottom:1px solid var(--line);padding:11px 0}
+.end{padding:100px 0 60px}.end h3{font-size:clamp(36px,7vw,68px);letter-spacing:-.03em;line-height:1.05;margin-bottom:18px}
+.mail{font-size:clamp(18px,4.5vw,28px);font-weight:700;color:var(--acc);word-break:break-all;margin-bottom:22px;user-select:all}
+footer{color:var(--mute);font-size:13px;padding-bottom:30px}
+@media(max-width:700px){figure,figure.big{grid-column:span 6}.two{grid-template-columns:1fr}header{padding-top:36px}section{padding-top:60px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<nav class="w"><a href="#top"><b>Rae</b></a><span><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></span></nav>
+<main class="w" id="top">
+<header><h1>Video editing that keeps people <em>watching.</em></h1>
+<p class="lead">I'm Rae, a video editor with 4 years of experience in comedy, short-form and long-form content.</p>
+<a class="btn" href="#contact">Work with me</a><a class="btn o" href="#work">See my work</a></header>
+<video controls playsinline preload="metadata" poster="poster.jpg" src="showreel.mp4"></video>
+<section id="work"><h2>Selected work</h2><div class="grid">
+<figure class="big"><img src="short.jpg" alt="Short-form edit for Lutfi Afansyah"><figcaption>Short-form<small>Lutfi Afansyah</small></figcaption></figure>
+<figure class="big"><img src="long.jpg" alt="Long-form comedy edit"><figcaption>Long-form<small>Storytelling and punchline timing</small></figcaption></figure>
+<figure><img src="beauty.jpg" alt="Beauty content"><figcaption>Beauty<small>Phoni (freelance)</small></figcaption></figure>
+<figure><img src="comedy.jpg" alt="Street comedy content"><figcaption>Street Comedy</figcaption></figure>
+<figure><img src="events.jpg" alt="Event coverage"><figcaption>Events</figcaption></figure>
+<figure class="big"><img src="mystery.jpg" alt="Mystery storytelling content"><figcaption>Mystery</figcaption></figure>
+<figure class="big"><img src="cinematic.jpg" alt="Cinematic edit"><figcaption>Cinematic</figcaption></figure>
+</div></section>
+<section id="about"><h2>About</h2><div class="two">
+<p class="big-t">I handle post-production end to end: editing, motion graphics, color correction and content optimization, with a focus on comedic timing, pacing and audience engagement.</p>
+<ul><li>Premiere Pro</li><li>After Effects</li><li>Audition</li><li>DaVinci Resolve</li><li>CapCut PC</li></ul></div></section>
+<section class="end" id="contact"><h2>Contact</h2><h3>Let's work.</h3>
+<p class="mail" id="m">nocturnaltown@gmail.com</p>
+<button class="btn" id="c">Copy email</button><a class="btn o" href="mailto:nocturnaltown@gmail.com">Send email</a>
+<p class="lead">Follow me: @oraeooo</p></section>
+</main><footer class="w">© 2026 Rae</footer>
+<script>c.onclick=()=>navigator.clipboard.writeText(m.textContent).then(()=>c.textContent='Copied',()=>c.textContent='Press and hold the email to copy')</script>
+</body></html>
